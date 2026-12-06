@@ -1,0 +1,20 @@
+{
+  "name": "openfoodfacts",
+  "package": "openfoodfacts",
+  "version": "1.0.0",
+  "title": "مكتبة openfoodfacts — مكتبة openfoodfacts للغة APL للغة APL",
+  "description": "مكتبة openfoodfacts للغة APL. كلمات عربية للغة APL تلف حزمة openfoodfacts.",
+  "entry": "openfoodfacts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openfoodfacts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openfoodfacts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openfoodfacts"
+}
